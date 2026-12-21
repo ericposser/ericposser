@@ -4,7 +4,7 @@
 
 **`Desenvolvedor Full Stack .NET`**
 
-Me chamo Eric, tenho 24 anos e sou natural do Rio Grande do Sul. Curso Sistemas de Informação na <a href="https://site.ufn.edu.br/" target="_blank">UFN – Universidade Franciscana</a>. Sou apaixonado por tecnologia desde pequeno e estudo desenvolvimento de software há mais de 5 anos. Tenho mais de 2 anos de experiência profissional com aplicações web, APIs e integrações em .NET, React e TypeScript, e interesse especial por IA aplicada ao desenvolvimento de software.
+Me chamo Eric, tenho 24 anos e sou natural do Rio Grande do Sul. Sou formado em Sistemas de Informação pela <a href="https://site.ufn.edu.br/" target="_blank">UFN – Universidade Franciscana</a>. Sou apaixonado por tecnologia desde pequeno e estudo desenvolvimento de software há mais de 5 anos. Tenho mais de 2 anos de experiência profissional com aplicações web, APIs e integrações utilizando .NET, React e TypeScript, além de interesse especial por IA aplicada ao desenvolvimento de software.
 
 ##
 
